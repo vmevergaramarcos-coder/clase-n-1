@@ -8,7 +8,6 @@ meme_dict = {
 for i in range(5):
     word = input("Escribe una palabra que no entiendas")
     word = word.lower()
-    
     if word in meme_dict.keys():
         print(meme_dict[word])
         # ¿Qué debemos hacer si se encuentra la palabra?
